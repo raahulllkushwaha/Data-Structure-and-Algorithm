@@ -294,6 +294,7 @@ Happy Coding! 🎉
 | [0215-kth-largest-element-in-an-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0275-h-index-ii) |
 | [0347-top-k-frequent-elements](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -450,6 +451,7 @@ Happy Coding! 🎉
 | [0179-largest-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
+| [0274-h-index](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0389-find-the-difference](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
@@ -865,4 +867,8 @@ Happy Coding! 🎉
 |  |
 | ------- |
 | [1510-stone-game-iv](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1510-stone-game-iv) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
