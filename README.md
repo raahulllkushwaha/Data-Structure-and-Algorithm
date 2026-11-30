@@ -64,6 +64,7 @@ Happy Coding! 🎉
 | [0169-majority-element](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0347-top-k-frequent-elements) |
+| [0380-insert-delete-getrandom-o1](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0380-insert-delete-getrandom-o1) |
 | [0389-find-the-difference](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -100,6 +101,7 @@ Happy Coding! 🎉
 | [0268-missing-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0273-integer-to-english-words) |
 | [0372-super-pow](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0372-super-pow) |
+| [0380-insert-delete-getrandom-o1](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0380-insert-delete-getrandom-o1) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0509-fibonacci-number) |
@@ -298,6 +300,7 @@ Happy Coding! 🎉
 | [0275-h-index-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0275-h-index-ii) |
 | [0347-top-k-frequent-elements](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0380-insert-delete-getrandom-o1](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0380-insert-delete-getrandom-o1) |
 | [0410-split-array-largest-sum](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0410-split-array-largest-sum) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0435-non-overlapping-intervals](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0435-non-overlapping-intervals) |
@@ -817,6 +820,7 @@ Happy Coding! 🎉
 ## Design
 |  |
 | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0380-insert-delete-getrandom-o1) |
 | [1352-product-of-the-last-k-numbers](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
@@ -871,4 +875,8 @@ Happy Coding! 🎉
 |  |
 | ------- |
 | [0274-h-index](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0274-h-index) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
