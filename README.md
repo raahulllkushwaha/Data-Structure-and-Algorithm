@@ -274,6 +274,7 @@ Happy Coding! 🎉
 | [0039-combination-sum](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0047-permutations-ii) |
+| [0055-jump-game](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0074-search-a-2d-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0088-merge-sorted-array) |
@@ -490,6 +491,7 @@ Happy Coding! 🎉
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0179-largest-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0179-largest-number) |
 | [0410-split-array-largest-sum](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0410-split-array-largest-sum) |
@@ -539,6 +541,7 @@ Happy Coding! 🎉
 | ------- |
 | [0022-generate-parentheses](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0032-longest-valid-parentheses) |
+| [0055-jump-game](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
