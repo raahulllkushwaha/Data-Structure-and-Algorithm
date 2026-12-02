@@ -58,6 +58,7 @@ Happy Coding! 🎉
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0160-intersection-of-two-linked-lists](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0160-intersection-of-two-linked-lists) |
@@ -92,6 +93,7 @@ Happy Coding! 🎉
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0050-powx-n) |
@@ -149,6 +151,7 @@ Happy Coding! 🎉
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0022-generate-parentheses) |
