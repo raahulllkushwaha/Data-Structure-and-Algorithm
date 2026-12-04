@@ -169,6 +169,7 @@ Happy Coding! 🎉
 | [0273-integer-to-english-words](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0273-integer-to-english-words) |
 | [0301-remove-invalid-parentheses](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0301-remove-invalid-parentheses) |
 | [0389-find-the-difference](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0392-is-subsequence) |
 | [0451-sort-characters-by-frequency](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0451-sort-characters-by-frequency) |
 | [0516-longest-palindromic-subsequence](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0516-longest-palindromic-subsequence) |
 | [0657-robot-return-to-origin](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0657-robot-return-to-origin) |
@@ -246,6 +247,7 @@ Happy Coding! 🎉
 | [0151-reverse-words-in-a-string](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0189-rotate-array) |
+| [0392-is-subsequence](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0392-is-subsequence) |
 | [0763-partition-labels](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0763-partition-labels) |
 | [0826-most-profit-assigning-work](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0826-most-profit-assigning-work) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -587,6 +589,7 @@ Happy Coding! 🎉
 | [0198-house-robber](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0338-counting-bits) |
+| [0392-is-subsequence](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0509-fibonacci-number) |
