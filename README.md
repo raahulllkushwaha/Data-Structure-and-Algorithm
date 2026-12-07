@@ -310,6 +310,7 @@ Happy Coding! 🎉
 | [0045-jump-game-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0047-permutations-ii) |
+| [0054-spiral-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0074-search-a-2d-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -637,6 +638,7 @@ Happy Coding! 🎉
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0036-valid-sudoku) |
+| [0054-spiral-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -718,6 +720,7 @@ Happy Coding! 🎉
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0043-multiply-strings) |
+| [0054-spiral-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0258-add-digits) |
 | [0566-reshape-the-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0566-reshape-the-matrix) |
 | [0657-robot-return-to-origin](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0657-robot-return-to-origin) |
