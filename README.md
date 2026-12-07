@@ -61,6 +61,7 @@ Happy Coding! 🎉
 | [0013-roman-to-integer](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0036-valid-sudoku](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0036-valid-sudoku) |
 | [0160-intersection-of-two-linked-lists](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
@@ -303,6 +304,7 @@ Happy Coding! 🎉
 | [0031-next-permutation](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0036-valid-sudoku](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0045-jump-game-ii) |
@@ -634,6 +636,7 @@ Happy Coding! 🎉
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
