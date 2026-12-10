@@ -79,6 +79,7 @@ Happy Coding! 🎉
 | [1128-number-of-equivalent-domino-pairs](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [1202-smallest-string-with-swaps](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2747-count-zero-request-servers) |
 | [2748-number-of-beautiful-pairs](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2748-number-of-beautiful-pairs) |
@@ -386,6 +387,7 @@ Happy Coding! 🎉
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2256-minimum-average-difference](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2301-match-substring-after-replacement](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -735,6 +737,7 @@ Happy Coding! 🎉
 | [1688-count-of-matches-in-tournament](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1688-count-of-matches-in-tournament) |
 | [1929-concatenation-of-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2295-replace-elements-in-an-array) |
 | [2974-minimum-number-game](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
