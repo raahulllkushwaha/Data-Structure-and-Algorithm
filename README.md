@@ -62,6 +62,7 @@ Happy Coding! 🎉
 | [0017-letter-combinations-of-a-phone-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0036-valid-sudoku) |
+| [0073-set-matrix-zeroes](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0073-set-matrix-zeroes) |
 | [0160-intersection-of-two-linked-lists](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
@@ -317,6 +318,7 @@ Happy Coding! 🎉
 | [0054-spiral-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0068-text-justification](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0068-text-justification) |
+| [0073-set-matrix-zeroes](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0074-search-a-2d-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0088-merge-sorted-array) |
@@ -648,6 +650,7 @@ Happy Coding! 🎉
 | ------- |
 | [0036-valid-sudoku](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0036-valid-sudoku) |
 | [0054-spiral-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
