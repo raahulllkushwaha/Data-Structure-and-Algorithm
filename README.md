@@ -66,6 +66,7 @@ Happy Coding! 🎉
 | [0073-set-matrix-zeroes](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0073-set-matrix-zeroes) |
 | [0160-intersection-of-two-linked-lists](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0380-insert-delete-getrandom-o1) |
@@ -173,6 +174,7 @@ Happy Coding! 🎉
 | [0131-palindrome-partitioning](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0151-reverse-words-in-a-string) |
 | [0179-largest-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0179-largest-number) |
+| [0205-isomorphic-strings](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0205-isomorphic-strings) |
 | [0273-integer-to-english-words](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0273-integer-to-english-words) |
 | [0301-remove-invalid-parentheses](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0301-remove-invalid-parentheses) |
 | [0389-find-the-difference](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
