@@ -193,6 +193,7 @@ Happy Coding! 🎉
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [1844-replace-all-digits-with-characters](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1844-replace-all-digits-with-characters) |
 | [1946-largest-number-after-mutating-substring](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1946-largest-number-after-mutating-substring) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2063-vowels-of-all-substrings](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2063-vowels-of-all-substrings) |
