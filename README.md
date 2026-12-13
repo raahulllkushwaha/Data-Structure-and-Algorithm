@@ -68,6 +68,7 @@ Happy Coding! 🎉
 | [0169-majority-element](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
+| [0290-word-pattern](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0380-insert-delete-getrandom-o1) |
 | [0389-find-the-difference](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
@@ -176,6 +177,7 @@ Happy Coding! 🎉
 | [0179-largest-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0205-isomorphic-strings) |
 | [0273-integer-to-english-words](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0273-integer-to-english-words) |
+| [0290-word-pattern](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0290-word-pattern) |
 | [0301-remove-invalid-parentheses](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0301-remove-invalid-parentheses) |
 | [0389-find-the-difference](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0392-is-subsequence) |
