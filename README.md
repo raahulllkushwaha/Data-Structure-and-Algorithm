@@ -67,6 +67,7 @@ Happy Coding! 🎉
 | [0160-intersection-of-two-linked-lists](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0347-top-k-frequent-elements) |
@@ -176,6 +177,7 @@ Happy Coding! 🎉
 | [0151-reverse-words-in-a-string](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0151-reverse-words-in-a-string) |
 | [0179-largest-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0242-valid-anagram) |
 | [0273-integer-to-english-words](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0273-integer-to-english-words) |
 | [0290-word-pattern](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0290-word-pattern) |
 | [0301-remove-invalid-parentheses](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0301-remove-invalid-parentheses) |
@@ -517,6 +519,7 @@ Happy Coding! 🎉
 | [0169-majority-element](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0215-kth-largest-element-in-an-array) |
+| [0242-valid-anagram](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0347-top-k-frequent-elements) |
