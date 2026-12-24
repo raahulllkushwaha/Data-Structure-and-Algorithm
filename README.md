@@ -114,6 +114,7 @@ Happy Coding! 🎉
 | [0258-add-digits](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0273-integer-to-english-words) |
+| [0319-bulb-switcher](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0319-bulb-switcher) |
 | [0372-super-pow](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0372-super-pow) |
 | [0380-insert-delete-getrandom-o1](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0380-insert-delete-getrandom-o1) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1046,4 +1047,8 @@ Happy Coding! 🎉
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
