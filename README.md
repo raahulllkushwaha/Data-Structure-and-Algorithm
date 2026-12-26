@@ -99,6 +99,7 @@ Happy Coding! 🎉
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
+| [3842-toggle-light-bulbs](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3934-smallest-unique-subarray) |
 ## Math
 |  |
@@ -457,6 +458,7 @@ Happy Coding! 🎉
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -565,6 +567,7 @@ Happy Coding! 🎉
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Ternary Search
@@ -786,6 +789,7 @@ Happy Coding! 🎉
 | [2974-minimum-number-game](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
