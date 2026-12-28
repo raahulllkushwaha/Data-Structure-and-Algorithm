@@ -469,6 +469,7 @@ Happy Coding! 🎉
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -684,6 +685,7 @@ Happy Coding! 🎉
 | [2256-minimum-average-difference](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2256-minimum-average-difference) |
 | [2772-apply-operations-to-make-all-array-elements-equal-to-zero](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2772-apply-operations-to-make-all-array-elements-equal-to-zero) |
 | [3364-minimum-positive-sum-subarray](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
