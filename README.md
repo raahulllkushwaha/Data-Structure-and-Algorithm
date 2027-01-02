@@ -219,6 +219,7 @@ Happy Coding! 🎉
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2262-total-appeal-of-a-string](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2409-count-days-spent-together) |
@@ -614,6 +615,7 @@ Happy Coding! 🎉
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2224-minimum-number-of-operations-to-convert-time) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2517-maximum-tastiness-of-candy-basket) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -808,6 +810,7 @@ Happy Coding! 🎉
 ## Enumeration
 |  |
 | ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2860-happy-students](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/2860-happy-students) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/raahulllkushwaha/Data-Structure-and-Algorithm/tree/master/3411-maximum-subarray-with-equal-products) |
